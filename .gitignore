@@ -1,0 +1,14 @@
+## .NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Sensitive config — keep local only
+appsettings.json
+appsettings.Development.json
+
+## Build artifacts
+out/
+publish/
